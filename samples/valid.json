@@ -1,0 +1,10 @@
+{"tables": {"cll_one_unit": {"2026": "832750", "2027": "855400"}, "cll_unit_basis": 1},
+ "loans": [
+    {"id": "V-1", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "200000", "reasonable_value": "200000", "down_payment": "10000", "base_loan_amount": "190000", "fee_financed": true, "stated": {"fee_pct": "1.50", "fee": "2850.00", "note_amount": "192850.00"}},
+    {"id": "V-2", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "subsequent", "purchase_price": "300000", "reasonable_value": "300000", "down_payment": "0", "base_loan_amount": "300000", "stated": {"fee_pct": "3.30", "fee": "9900.00", "note_amount": "300000.00"}},
+    {"id": "V-3", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "reservist", "use": "initial", "base_loan_amount": "250000", "fee_financed": true, "stated": {"fee": "5375.00", "note_amount": "255375.00"}},
+    {"id": "V-4", "closing_date": "2026-03-10", "type": "irrrl", "obligor": "active_duty_veteran", "use": "subsequent", "base_loan_amount": "200000", "stated": {"fee_pct": "0.50", "fee": "1000.00"}},
+    {"id": "V-5", "closing_date": "2026-05-04", "type": "assumption", "obligor": "other", "use": "initial", "unpaid_balance": "180000", "stated": {"fee": "900.00"}},
+    {"id": "V-6", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "400000", "reasonable_value": "400000", "down_payment": "0", "base_loan_amount": "400000", "exemption": "purple_heart", "purple_heart_evidence_date": "2026-05-31", "stated": {"fee_pct": "0", "fee": "0.00"}},
+    {"id": "V-7", "closing_date": "2027-01-04", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "600000", "reasonable_value": "600000", "down_payment": "0", "base_loan_amount": "600000", "entitlement_used_unrestored": "75000", "stated": {"guaranty": "138850.00", "remaining_entitlement": "138850.00", "required_down_payment": "8920.00"}}
+ ]}

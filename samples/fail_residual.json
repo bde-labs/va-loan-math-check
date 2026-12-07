@@ -1,0 +1,8 @@
+{"tables": {"cll_one_unit": {"2026": "832750", "2027": "855400"}, "cll_unit_basis": 1},
+ "loans": [
+    {"id": "S-1", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "150000", "state": "TX", "family_size": 4, "stated": {"residual_guideline": "868.00"}},
+    {"id": "S-2", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "150000", "state": "TX", "family_size": 4, "military_nearby_base": true, "military_reduction_pct": "4"},
+    {"id": "S-3", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "150000", "state": "GU", "family_size": 3, "stated": {"residual_guideline": "900.00"}},
+    {"id": "S-4", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "79999.50", "state": "OH", "family_size": 3},
+    {"id": "S-5", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "200000", "state": "CA", "family_size": 8, "residual_income": "1000", "dti_pct": "42"}
+ ]}
