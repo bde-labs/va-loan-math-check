@@ -1,0 +1,10 @@
+{"tables": {"cll_one_unit": {"2026": "832750", "2027": "855400"}, "cll_unit_basis": 1},
+ "loans": [
+    {"id": "F-1", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "200000", "reasonable_value": "200000", "down_payment": "9600", "base_loan_amount": "190400", "stated": {"fee": "2856.00"}},
+    {"id": "F-2", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "200000", "reasonable_value": "200000", "down_payment": "10000", "base_loan_amount": "190000", "fee_financed": true, "stated": {"fee": "2892.75"}},
+    {"id": "F-3", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "200000", "reasonable_value": "200000", "down_payment": "20000", "base_loan_amount": "180000", "fee_financed": true, "stated": {"note_amount": "180000.00"}},
+    {"id": "F-4", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "200000", "reasonable_value": "200000", "down_payment": "10000", "base_loan_amount": "190000", "fee_financed": true, "lender_flat_charge": "1950.00"},
+    {"id": "F-5", "closing_date": "2026-06-01", "type": "cash_out_refi", "obligor": "active_duty_veteran", "use": "initial", "base_loan_amount": "120000", "entitlement_used_unrestored": "30000", "stated": {"guaranty": "36000.00", "remaining_entitlement": "178187.50"}},
+    {"id": "F-6", "closing_date": "2026-06-01", "type": "purchase", "obligor": "active_duty_veteran", "use": "initial", "purchase_price": "600000", "reasonable_value": "600000", "down_payment": "0", "base_loan_amount": "600000", "entitlement_used_unrestored": "75000", "stated": {"required_down_payment": "15000.00"}},
+    {"id": "F-7", "closing_date": "2026-06-01", "type": "purchase", "obligor": "other", "use": "initial", "purchase_price": "250000", "reasonable_value": "250000", "down_payment": "0", "base_loan_amount": "250000"}
+ ]}
